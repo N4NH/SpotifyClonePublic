@@ -11,12 +11,12 @@
 - **Trang phát hành mới nhất (tự chuyển tới bản mới nhất):** [Releases — Latest](https://github.com/N4NH/SpotifyClonePublic/releases/latest)
 - **Tất cả phiên bản:** [All Releases](https://github.com/N4NH/SpotifyClonePublic/releases)
 
-### Phiên bản hiện tại: `v1.1.8`
+### Phiên bản hiện tại: `v1.1.9`
 
 | Phiên bản | Tải trực tiếp | Ghi chú |
 | --- | --- | --- |
-| **Setup (Khuyên dùng)** | [SpotifyClone-Setup-1.1.8.exe](https://github.com/N4NH/SpotifyClonePublic/releases/download/v1.1.8/SpotifyClone-Setup-1.1.8.exe) | Chọn thư mục cài đặt, tạo shortcut Desktop/Start Menu, hỗ trợ **tự động cập nhật** trong app |
-| **Portable (Không cần cài)** | [SpotifyClone-Portable-1.1.8.exe](https://github.com/N4NH/SpotifyClonePublic/releases/download/v1.1.8/SpotifyClone-Portable-1.1.8.exe) | Chạy trực tiếp 1 file `.exe` (khi có bản mới app sẽ báo và mở trang tải) |
+| **Setup (Khuyên dùng)** | [SpotifyClone-Setup-1.1.9.exe](https://github.com/N4NH/SpotifyClonePublic/releases/download/v1.1.9/SpotifyClone-Setup-1.1.9.exe) | Chọn thư mục cài đặt, tạo shortcut Desktop/Start Menu, hỗ trợ **tự động cập nhật** trong app |
+| **Portable (Không cần cài)** | [SpotifyClone-Portable-1.1.9.exe](https://github.com/N4NH/SpotifyClonePublic/releases/download/v1.1.9/SpotifyClone-Portable-1.1.9.exe) | Chạy trực tiếp 1 file `.exe` (khi có bản mới app sẽ báo và mở trang tải) |
 
 ---
 
